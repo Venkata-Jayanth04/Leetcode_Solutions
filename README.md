@@ -131,6 +131,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | ------- |
 | [0002-add-two-numbers](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 | [1197-parsing-a-boolean-expression](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1197-parsing-a-boolean-expression) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1667-find-kth-bit-in-nth-binary-string) |
@@ -157,6 +158,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0013-roman-to-integer](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0050-powx-n) |
 | [0319-bulb-switcher](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
+| [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 | [2571-find-the-pivot-integer](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/2571-find-the-pivot-integer) |
 | [2661-smallest-missing-non-negative-integer-after-operations](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/2661-smallest-missing-non-negative-integer-after-operations) |
@@ -165,10 +167,12 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
+| [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 ## Memoization
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 ## Binary Search
 |  |
