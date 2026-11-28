@@ -20,6 +20,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0189-rotate-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0219-contains-duplicate-ii) |
+| [0283-move-zeroes](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1350-remove-sub-folders-from-the-filesystem) |
 | [1626-can-make-arithmetic-progression-from-sequence](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1626-can-make-arithmetic-progression-from-sequence) |
 | [1833-maximum-ice-cream-bars](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1833-maximum-ice-cream-bars) |
@@ -68,6 +69,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0189-rotate-array) |
+| [0283-move-zeroes](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0344-reverse-string) |
 ## Tree
 |  |
