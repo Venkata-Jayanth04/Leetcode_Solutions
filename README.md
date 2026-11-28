@@ -17,6 +17,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0134-gas-station](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0136-single-number) |
 | [0169-majority-element](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0219-contains-duplicate-ii) |
 | [1350-remove-sub-folders-from-the-filesystem](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1350-remove-sub-folders-from-the-filesystem) |
@@ -66,6 +67,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0125-valid-palindrome](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0125-valid-palindrome) |
+| [0189-rotate-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0344-reverse-string](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0344-reverse-string) |
 ## Tree
 |  |
@@ -159,6 +161,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0009-palindrome-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0013-roman-to-integer) |
 | [0050-powx-n](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0050-powx-n) |
+| [0189-rotate-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0319-bulb-switcher) |
 | [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
