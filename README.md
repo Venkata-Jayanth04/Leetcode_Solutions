@@ -15,6 +15,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0049-group-anagrams](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0075-sort-colors) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0134-gas-station) |
 | [0136-single-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0136-single-number) |
@@ -185,6 +186,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0005-longest-palindromic-substring](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 ## Memoization
