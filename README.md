@@ -13,6 +13,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
 | [0049-group-anagrams](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0075-sort-colors](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0134-gas-station) |
@@ -183,6 +184,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0042-trapping-rain-water) |
+| [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0509-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0509-fibonacci-number) |
 | [1013-fibonacci-number](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1013-fibonacci-number) |
 ## Memoization
@@ -233,6 +235,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0169-majority-element) |
 | [0190-reverse-bits](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0190-reverse-bits) |
 ## Brainteaser
