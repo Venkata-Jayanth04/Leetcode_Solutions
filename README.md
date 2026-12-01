@@ -15,6 +15,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 | [0048-rotate-image](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0053-maximum-subarray) |
+| [0054-spiral-matrix](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [0075-sort-colors](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0075-sort-colors) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -169,6 +170,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 ## Simulation
 |  |
 | ------- |
+| [0054-spiral-matrix](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [1667-find-kth-bit-in-nth-binary-string](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/1667-find-kth-bit-in-nth-binary-string) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Math
@@ -263,6 +265,7 @@ This repository contains optimized solutions for various LeetCode problems, impl
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0048-rotate-image) |
+| [0054-spiral-matrix](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/0073-set-matrix-zeroes) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/Venkata-Jayanth04/Leetcode_Solutions/tree/master/3286-find-a-safe-walk-through-a-grid) |
 ## Shortest Path
